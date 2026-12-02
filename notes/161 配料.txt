@@ -1,0 +1,33 @@
+﻿161 配料
+========================================
+ingredients; the auxiliary components added to a main material — in cooking, the seasonings and extras
+Origin: 配 is 'to match, to proportion' and 料 is 'material': the materials you apportion alongside the main one. 主料 is the main ingredient, 配料 the supporting ones.
+Added: 2026-12-01
+Audio: 161 配料
+------------------------------------------------------------------
+
+1. 配料放在最后加，味道更好。
+   Meaning: Adding the seasonings last tastes better.
+   Note: 放在最后加 = add at the very end.
+
+2. 少放点配料，保留食材本身的味道。
+   Meaning: Use fewer seasonings and keep the ingredient's own flavour.
+   Note: 保留 = to retain; 食材 = food ingredient.
+
+3. 配料表上排在第一位的是糖，不是面粉。
+   Meaning: Sugar, not flour, comes first on the ingredient list.
+   Note: 配料表 is the ingredient list; 排在第一位 means ranked first.
+
+4. 他在配料车间干了十年，闭着眼也能抓准分量。
+   Meaning: He worked in the ingredient workshop for ten years and can get the amounts right even with his eyes closed.
+   Note: Mid-sentence use after a verb; 分量 means the quantity or portion used.
+
+5. 这家小店的配料算不上讲究，生意却一直很好。
+   Meaning: This small shop's ingredients are hardly refined, yet its business has always been good.
+   Note: 算不上 is a soft negation; 讲究 means fastidious or refined.
+
+Collocations:
+  配料表 - ingredients list
+  配料比例 - the ratio of ingredients
+  主料和配料 - main ingredient and seasonings
+

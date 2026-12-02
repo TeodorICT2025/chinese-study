@@ -1,0 +1,33 @@
+﻿179 降
+========================================
+to fall, drop, or lower — the downward counterpart of 升, in 下降, 降价, 降低, 降温
+Origin: The character has the mound radical: going down from a height. It covers both natural falls (降温) and deliberate lowering (降价).
+Added: 2026-12-01
+Audio: 179 降
+------------------------------------------------------------------
+
+1. 他的声音降了下来。
+   Meaning: His voice dropped.
+   Note: 降下来 = to come down; with 下来 as a complement.
+
+2. 公司决定降低价格。
+   Meaning: The company decided to lower the price.
+   Note: 降低 is the full verb; 降 is the bound form.
+
+3. 最近气温降得很快。
+   Meaning: The temperature has been dropping fast lately.
+   Note: 降得 + adverb = falls in a certain way.
+
+4. 这场比赛输了，球队就降到第二名。
+   Meaning: Having lost this match, the team dropped to second place.
+   Note: 降 + 到 + a ranking means falling to that position, not physically moving down.
+
+5. 空调的温度还能再降一点吗？
+   Meaning: Can the air conditioner be turned down a bit more?
+   Note: 降一点 is a polite request to lower a setting; 还能再 asks whether more is possible.
+
+Collocations:
+  降价 - to cut prices
+  降温 - to cool down
+  降到 - to fall to
+

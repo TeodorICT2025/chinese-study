@@ -1,0 +1,33 @@
+﻿193 生成
+========================================
+to generate or be formed — data, files, documents produced automatically; also natural formation (crystals, ice)
+Origin: 生 'to come into being' + 成 'to become complete': it comes into existence and takes shape. Strongly associated with systems and nature generating something, not people manufacturing it.
+Added: 2026-12-01
+Audio: 193 生成
+------------------------------------------------------------------
+
+1. 这个二维码是随机生成的。
+   Meaning: This QR code was randomly generated.
+   Note: 随机生成 = randomly generated.
+
+2. 图片生成需要几秒钟。
+   Meaning: Image generation takes a few seconds.
+   Note: AI context: 图片生成 = image generation.
+
+3. 温度不够，冰块根本没有生成。
+   Meaning: It was not cold enough, so no ice formed at all.
+   Note: Negation: ice never formed because it stayed too warm.
+
+4. 雨水积在低洼处，生成了一片小水塘。
+   Meaning: Rainwater collected in the low ground, forming a small pond.
+   Note: Mid-sentence use describing rainwater forming a small pond.
+
+5. 只要上传几张照片，软件就能生成一整段视频。
+   Meaning: Just upload a few photos and the software generates a whole video.
+   Note: A longer sentence on turning photos into a short video.
+
+Collocations:
+  自动生成 - to generate automatically
+  生成数据 - to generate data
+  随机生成 - to generate randomly
+

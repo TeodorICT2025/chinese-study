@@ -1,0 +1,33 @@
+﻿150 崩盘
+========================================
+a market crash or collapse — prices falling catastrophically, used of stocks, property, and crypto
+Origin: 崩 is 'to collapse, to cave in' and 盘 is 'the board' where prices are listed: the board itself caves in. A finance-specific word, stronger than 下跌 (to fall).
+Added: 2026-12-01
+Audio: 150 崩盘
+------------------------------------------------------------------
+
+1. 股市突然崩盘。
+   Meaning: The stock market suddenly crashed.
+   Note: 股市崩盘 is the core collocation.
+
+2. 那次崩盘让很多人破产。
+   Meaning: That crash bankrupted many people.
+   Note: 让 + person + result; 破产 = to go bankrupt.
+
+3. 市场真的会再次崩盘吗？
+   Meaning: Will the market really crash again?
+   Note: question about whether a market will crash again
+
+4. 这一次，价格并没有崩盘。
+   Meaning: This time, prices did not crash.
+   Note: negated form denying that prices crashed this time
+
+5. 谁也没料到，看似稳固的体系会在一夜之间崩盘。
+   Meaning: No one expected a seemingly solid system to crash overnight.
+   Note: longer sentence with an unexpected collapse that happens overnight
+
+Collocations:
+  股市崩盘 - a stock market crash
+  市场崩盘 - a market crash
+  崩盘风险 - risk of a crash
+

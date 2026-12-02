@@ -1,0 +1,34 @@
+﻿70 举一反三
+========================================
+To infer many analogous cases from a single example; the mark of a learner who grasps the underlying rule instead of memorising one instance of it.
+Origin: 举 is to raise or cite, 一 is one, 反 is to turn over and infer, and 三 stands for several. Confucius said that a person shown one corner of a square who cannot infer the other three cannot be taught further; the idiom condenses that test of understanding.
+Added: 2026-12-01
+Audio: 70 举一反三
+------------------------------------------------------------------
+
+1. 好学生能举一反三，不死记答案。
+   Meaning: A good student generalises from one case instead of memorising answers.
+   Note: Often contrasted with rote learning; the subject is a learner, not a method.
+
+2. 学语言要会举一反三。
+   Meaning: Learning a language requires you to generalise from examples.
+   Note: Follows 要会 to describe a study skill that is worth acquiring early on.
+
+3. 老师希望我们举一反三地思考。
+   Meaning: The teacher wants us to reason by analogy.
+   Note: With 地 it modifies a mental verb such as 思考 or 推理.
+
+4. 他举一反三，很快掌握了新方法。
+   Meaning: He generalised quickly and soon had the new method in hand.
+   Note: Frequently used to explain rapid progress achieved after only a minimal amount of instruction.
+
+5. 只讲一个例子，你就要举一反三。
+   Meaning: I give one example, and you are expected to work out the rest.
+   Note: The 就 stresses that generalisation is expected straight away rather than later.
+
+Collocations:
+  举一反三的能力 - the ability to generalise from one case
+  举一反三地运用 - to apply by analogy
+  学会举一反三 - to learn to draw general lessons
+  触类旁通、举一反三 - to master one field and infer the rest
+

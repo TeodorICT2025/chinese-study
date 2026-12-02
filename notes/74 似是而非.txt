@@ -1,0 +1,34 @@
+﻿74 似是而非
+========================================
+Apparently correct but actually wrong; describing an argument, definition, or claim that sounds plausible and yet proves false or misleading on closer inspection.
+Origin: 似 is to resemble, 是 is right, 而 is but, and 非 is wrong. The phrase sets correctness and falseness side by side: the thing wears the appearance of truth, and that appearance is precisely what makes it dangerous, since an obvious error would be easy to reject.
+Added: 2026-12-01
+Audio: 74 似是而非
+------------------------------------------------------------------
+
+1. 这种说法似是而非，不能轻信。
+   Meaning: This claim only sounds right; do not take it at face value.
+   Note: Usually modifies 说法, 结论, or 道理; it delivers a judgement rather than a description.
+
+2. 他的结论似是而非，经不起推敲。
+   Meaning: His conclusion is specious and will not bear scrutiny.
+   Note: Often followed by evidence of weakness, as in 经不起推敲, meaning it collapses under examination.
+
+3. 似是而非的道理最容易骗人。
+   Meaning: Specious reasoning is the easiest thing to be fooled by.
+   Note: It claims deceptive plausibility, and is therefore stronger than a plain 错的.
+
+4. 那是一个似是而非的答案。
+   Meaning: That is an answer that looks right but is not.
+   Note: As an attributive it takes 的; as a predicate it can stand alone after 是.
+
+5. 很多广告用语似是而非。
+   Meaning: Much advertising language is plausible rather than accurate.
+   Note: Common with 广告用语 or 口号, where wording is designed to persuade rather than inform.
+
+Collocations:
+  似是而非的说法 - a plausible but false statement
+  似是而非的结论 - a specious conclusion
+  似是而非的道理 - specious reasoning
+  似是而非的论调 - a misleading line of argument
+

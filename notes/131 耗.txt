@@ -1,0 +1,34 @@
+﻿131 耗
+========================================
+a bound morpheme meaning to consume or exhaust — time, electricity, energy, fuel; it does not stand alone
+Origin: The character shows grain being used up. From 'using up' come 耗时 (time-consuming), 耗电 (power-hungry), 消耗 (to consume), 耗费 (to expend), and 油耗 (fuel consumption).
+Added: 2026-12-01
+Audio: 131 耗
+------------------------------------------------------------------
+
+1. 这个项目耗时三个月。
+   Meaning: This project took three months.
+   Note: 耗时 = to take (time); 耗 + 时.
+
+2. 长期熬夜会消耗你的精力。
+   Meaning: Staying up late night after night drains your energy.
+   Note: 消耗 = to consume; the most general compound.
+
+3. 这样做耗费了太多时间。
+   Meaning: Doing it this way wasted too much time.
+   Note: 耗费 = to expend, slightly formal.
+
+4. 这辆车的油耗比想象中高。
+   Meaning: This car's fuel consumption is higher than expected.
+   Note: 油耗 = fuel consumption.
+
+5. 与其在这里耗时间争论，不如先动手试试。
+   Meaning: Rather than waste time arguing here, it is better to start trying.
+   Note: Longer sentence using the 与其…不如 pattern about wasting time.
+
+Collocations:
+  耗时 - time-consuming
+  耗电 - power-hungry
+  消耗 - to consume
+  油耗 - fuel consumption
+
