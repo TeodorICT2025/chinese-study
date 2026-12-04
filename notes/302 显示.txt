@@ -1,0 +1,34 @@
+﻿302 显示
+========================================
+to show or reveal information, data, results, or evidence, especially on a screen or instrument; contrasts with 展现 and 呈现, which stress unfolding or appearing rather than measurable facts.
+Origin: 显 pictures brightness brought out into the open (sun over an emblem), and 示 is an altar where things are shown; together they image something made plainly visible so it can be read off — hence data, readings and screens.
+Added: 2026-12-01
+Audio: 302 显示
+------------------------------------------------------------------
+
+1. 屏幕显示电量不足，请及时充电。
+   Meaning: The screen shows that the battery is low; please charge it soon.
+   Note: Use 显示 when a device or screen reports information; the subject is usually a machine.
+
+2. 调查结果显示，多数人支持这个方案。
+   Meaning: The survey results show that most people support this plan.
+   Note: Results, surveys and reports 显示 findings; this is the standard news-reporting pattern.
+
+3. 仪表盘上显示的温度突然升高了。
+   Meaning: The temperature shown on the dashboard suddenly rose.
+   Note: Instruments and gauges 显示 readings; 仪表盘 is the dashboard or instrument panel.
+
+4. 他的表情显示出内心的紧张。
+   Meaning: His expression revealed the nervousness inside him.
+   Note: 显示出 + abstract noun means the face or manner reveals a hidden feeling.
+
+5. 这些数据能显示什么规律呢？
+   Meaning: What pattern can these data reveal?
+   Note: A question with 能显示 asks what a set of data can reveal; 规律 is a pattern.
+
+Collocations:
+  数据显示 - data shows; the data indicate
+  显示屏 - display screen
+  显示出 - to reveal, bring out (as a result)
+  显示结果 - display the results; the results show
+

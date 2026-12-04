@@ -1,0 +1,34 @@
+﻿307 透露
+========================================
+To disclose or let slip information, plans, or figures, often informally or unofficially; contrasts with 发布 (formal public release) and 揭示 (analytical uncovering of truth).
+Origin: 透 (penetrate through) + 露 (dew, exposed) pictures something seeping out through a gap and becoming visible. Information leaks through an opening rather than being announced, which is why 透露 suggests partial, often unofficial disclosure.
+Added: 2026-12-01
+Audio: 307 透露
+------------------------------------------------------------------
+
+1. 他向记者透露，公司明年将开设新工厂。
+   Meaning: He disclosed to reporters that the company will open a new factory next year.
+   Note: Neutral reporting verb; the source is a person or insider.
+
+2. 据知情人士透露，双方谈判已经进入最后阶段。
+   Meaning: According to people familiar with the matter, the negotiations have entered their final stage.
+   Note: 据…透露 is a common pattern for citing unnamed sources.
+
+3. 她不肯透露辞职的真正原因。
+   Meaning: She refused to disclose the real reason for resigning.
+   Note: The negated form highlights refusal; the object is the hidden fact.
+
+4. 会上透露的消息很快传遍了整个部门。
+   Meaning: The news revealed at the meeting quickly spread through the whole department.
+   Note: Attributive 透露的 modifies the news; the tone is journalistic.
+
+5. 这些数据尚未对外透露。
+   Meaning: These figures have not yet been released to the public.
+   Note: 尚未 adds formality; the subject is the information itself.
+
+Collocations:
+  透露消息 - to leak or disclose news
+  拒绝透露 - to refuse to disclose
+  据…透露 - according to disclosures from…
+  透露风声 - to let slip a hint
+
