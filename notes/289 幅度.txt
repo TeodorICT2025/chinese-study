@@ -1,0 +1,34 @@
+﻿289 幅度
+========================================
+The size or range of a change, especially how far a quantity rises, falls, or varies; used of prices, growth, and policy adjustments.
+Origin: English: 幅 is the width of a piece of cloth, and 度 is a measure. The pair first measured how wide a bolt of cloth was; by extension it names the breadth or size of any change that can be measured.
+Added: 2026-12-01
+Audio: 289 幅度
+------------------------------------------------------------------
+
+1. 这次价格调整的幅度有多大？
+   Meaning: How big is the scale of this price adjustment?
+   Note: Question pattern with 有多大, common in reports on changes.
+
+2. 气温变化的幅度并不像预报的那么大。
+   Meaning: The temperature change was not as great as forecast.
+   Note: Negated comparison; 并不 politely softens a factual correction of a forecast.
+
+3. 公司今年提高了研发投入的幅度。
+   Meaning: The company has widened the range of its R&D spending this year.
+   Note: Mid-sentence use as object of 提高; typical business phrasing.
+
+4. 从数据看，收入的增长幅度明显高于去年。
+   Meaning: Judging from the data, income growth was clearly higher than last year.
+   Note: Frequent in analysis, where 幅度 pairs with 高于 or 低于.
+
+5. 他说话时手势的幅度很大，显得很有力量。
+   Meaning: His gestures were wide when he spoke, which made him seem forceful.
+   Note: Physical sense of range of movement, not only numbers.
+
+Collocations:
+  调整幅度 - extent of an adjustment
+  增长幅度 - rate or size of growth
+  变化幅度 - range of variation
+  大幅度 - by a large margin, substantially
+

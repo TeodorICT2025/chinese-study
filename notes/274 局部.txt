@@ -1,0 +1,34 @@
+﻿274 局部
+========================================
+Partial or local; affecting or relating to only one part of a whole, used of changes, damage, conflicts, treatments, weather, and photographs (as opposed to the whole).
+Origin: Literally 'layer + part': 局 names a bounded section or office, 部 a division, so the pair pictures one sectioned-off compartment of a whole. The image yields 'only that part, not the whole scope' — what happens locally rather than everywhere.
+Added: 2026-12-01
+Audio: 274 局部
+------------------------------------------------------------------
+
+1. 这场雨是局部地区才有，还是全城都下？
+   Meaning: Is this rain falling only in some parts, or across the whole city?
+   Note: Weather forecasts often pair it with the word for region or district.
+
+2. 别担心，那只是局部的划痕，不影响使用。
+   Meaning: Don't worry, those are just scratches in one spot and won't affect use.
+   Note: Common for minor damage in one spot, as opposed to everything.
+
+3. 医生先对局部做了麻醉，然后才开始缝合伤口。
+   Meaning: The doctor first numbed the area, then began stitching the wound.
+   Note: Medical contexts: the specific area being treated, not the whole body.
+
+4. 这次冲突虽然在局部造成了混乱，但整体局势仍然可控。
+   Meaning: Though the clash caused disorder in limited areas, the overall situation remains under control.
+   Note: Contrasts one part with the overall picture or situation.
+
+5. 照片的局部有些模糊，放大以后才看清细节。
+   Meaning: Parts of the photo are a little blurry; you only see the detail once enlarged.
+   Note: Said of part of an image or object, not the whole.
+
+Collocations:
+  局部地区 - part of a region; localized areas
+  局部麻醉 - local anesthesia
+  局部战争 - limited or localized war
+  局部利益 - partial, sectional interests
+
