@@ -1,0 +1,33 @@
+﻿74 农田
+========================================
+farmland, cultivated fields used for growing crops, as distinct from wild land, forests, or land built over
+Origin: 农 means 'agriculture or farming', and 田 is a cultivated field. The compound simply joins the activity to the land it uses, so 农田 names land kept under cultivation, including paddies and dry fields, rather than any open countryside.
+Added: 2026-12-01
+Audio: 74 农田
+------------------------------------------------------------------
+
+1. 农民在农田里辛勤地劳作。
+   Meaning: The farmers work hard in the fields.
+   Note: Takes 里 as a location; 辛勤地 describes the farmers' hard, steady work.
+
+2. 灌溉系统让农田不再缺水。
+   Meaning: The irrigation system keeps the farmland from running short of water.
+   Note: Common with 灌溉, 水利, and 建设; the subject is usually a system or project.
+
+3. 山那边那片农田，今年是谁在种？
+   Meaning: That stretch of farmland beyond the hill — who is farming it this year?
+   Note: Topicalized place phrase first, then 是谁在种 asks about the farmer.
+
+4. 这些年，村里的农田没有人愿意接手。
+   Meaning: In recent years nobody in the village has been willing to take over the farmland.
+   Note: 没有愿意 is a natural negation; 接手 means to take the work over.
+
+5. 这一带被划为永久基本农田，不能再建厂。
+   Meaning: This area has been designated permanent basic farmland, so no more factories can be built.
+   Note: 基本农田 is the official term; 划为 marks an official designation.
+
+Collocations:
+  农田水利 - farmland irrigation and water conservancy
+  保护农田 - to protect farmland
+  大片农田 - a large expanse of farmland
+

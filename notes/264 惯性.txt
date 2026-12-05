@@ -1,0 +1,34 @@
+﻿264 惯性
+========================================
+Inertia — used literally in physics of a body resisting any change in its motion, and figuratively of habits, institutions, or habits of thought that keep going on past force.
+Origin: 惯 is 'accustomed, habitual' and 性 is 'nature, property'. Together they name the property by which a body or a person keeps moving the old way: the habit-like resistance that physics calls inertia.
+Added: 2026-12-01
+Audio: 264 惯性
+------------------------------------------------------------------
+
+1. 这是惯性思维，还是你真的想过？
+   Meaning: Is that habitual thinking, or did you actually think it through?
+   Note: 惯性思维 is the key compound; 还是 offers two competing readings.
+
+2. 车停了，可惯性不会立刻消失。
+   Meaning: The car has stopped, but inertia does not vanish at once.
+   Note: 可…不会立刻… states a physical fact with a conversational turn.
+
+3. 由于惯性，他每天还是走那条老路。
+   Meaning: Out of inertia, he still takes the same old route every day.
+   Note: 由于惯性 opens the clause with the cause, a written-register move.
+
+4. 机构的惯性太强，一项小改革往往要拖上好几年。
+   Meaning: Institutional inertia is so strong that a small reform often drags on for years.
+   Note: 机构的惯性太强 extends inertia from physical objects to institutions and their habits.
+
+5. 列车刹车后，巨大的惯性把乘客推向前方。
+   Meaning: After the train braked, its huge inertia threw the passengers forward.
+   Note: 巨大的惯性把…推向… is a concrete physical image, not figurative.
+
+Collocations:
+  惯性思维 - habitual thinking
+  由于惯性 - out of inertia
+  克服惯性 - to overcome inertia
+  惯性下滑 - a decline that feeds on itself
+

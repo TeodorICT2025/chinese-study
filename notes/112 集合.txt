@@ -1,0 +1,33 @@
+﻿112 集合
+========================================
+to assemble or gather people; also a set (in mathematics)
+Origin: 集 is 'to flock together, a collection' and 合 is 'to join': bringing separate things into one place. The same image gives the mathematical 'set'.
+Added: 2026-12-01
+Audio: 112 集合
+------------------------------------------------------------------
+
+1. 请在操场集合。
+   Meaning: Please assemble on the sports field.
+   Note: A command in schools and teams; 操场 = sports ground.
+
+2. 老师集合了全班同学。
+   Meaning: The teacher gathered the whole class.
+   Note: Transitive: 集合 + people.
+
+3. 集合时间是早上八点。
+   Meaning: Assembly time is eight in the morning.
+   Note: 集合时间 = assembly time; common in itineraries.
+
+4. 这两个集合有交集。
+   Meaning: These two sets intersect.
+   Note: Mathematical sense: 集合 = set, 交集 = intersection.
+
+5. 一声哨响，队伍迅速集合。
+   Meaning: At the whistle, the team assembled quickly.
+   Note: 一声哨响 = at the sound of the whistle.
+
+Collocations:
+  集合地点 - assembly point
+  集合时间 - assembly time
+  迅速集合 - to assemble quickly
+

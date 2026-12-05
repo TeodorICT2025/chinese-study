@@ -1,0 +1,33 @@
+﻿162 上升
+========================================
+to rise — intransitive, used of statistics, trends, and natural quantities
+Origin: 上 is 'up' and 升 is 'to rise': rise upward. It never takes an object — you say 价格上升, not 上升价格.
+Added: 2026-12-01
+Audio: 162 上升
+------------------------------------------------------------------
+
+1. 失业率上升了。
+   Meaning: The unemployment rate went up.
+   Note: Statistics: 率 + 上升.
+
+2. 房价上升得很快。
+   Meaning: Housing prices are rising fast.
+   Note: 上升得 + adverb.
+
+3. 热气球慢慢上升到云层上面。
+   Meaning: The hot-air balloon slowly rose above the clouds.
+   Note: 上升 + 到 + a place describes upward movement to a physical height.
+
+4. 这个月销量没有上升，还掉了一点。
+   Meaning: Sales did not rise this month; they even slipped a little.
+   Note: 没有 + 上升 negates the trend, and 还 adds that things went further the other way.
+
+5. 新教练来了以后，球队的排名一路上升到第三位。
+   Meaning: After the new coach arrived, the team's ranking climbed all the way to third.
+   Note: 一路上升到 means rising steadily to a point; 排名 is the usual word for a ranking.
+
+Collocations:
+  持续上升 - to keep rising
+  明显上升 - to rise markedly
+  上升趋势 - an upward trend
+

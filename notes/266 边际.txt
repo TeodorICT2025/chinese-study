@@ -1,0 +1,34 @@
+﻿266 边际
+========================================
+The outer edge or boundary of something, or the extra amount gained from one more unit; used of territory, economic returns, and abstract limits.
+Origin: English: 边 is a border or side, and 际 is a junction or boundary line. Together they picture the line where one thing meets another, giving the sense of a rim, a limit, or the extra yield at the edge of production.
+Added: 2026-12-01
+Audio: 266 边际
+------------------------------------------------------------------
+
+1. 这块地的边际在哪里，你清楚吗？
+   Meaning: Do you know where the boundary of this plot of land is?
+   Note: Asks about a physical boundary; common in land and property talk.
+
+2. 他做事从来没有边际，让人担心。
+   Meaning: He never shows any restraint in what he does, which worries people.
+   Note: Here 边际 means limits; the phrase is mildly critical in tone.
+
+3. 边际收益递减是经济学里的常识。
+   Meaning: Diminishing marginal returns are common knowledge in economics.
+   Note: Fixed technical term; 边际 modifies 收益 in economic writing.
+
+4. 站在沙漠的边际，他望见远处有一片绿洲。
+   Meaning: Standing at the edge of the desert, he saw an oasis in the distance.
+   Note: Literary description of a place's rim; often used with 站在.
+
+5. 我们讨论的只是问题的边际，并未触及核心。
+   Meaning: What we discussed was only the margins of the issue and never its core.
+   Note: Metaphorical use meaning peripheral aspects of a matter.
+
+Collocations:
+  边际成本 - marginal cost
+  边际收益 - marginal revenue
+  边际效应 - marginal effect
+  边际地带 - border zone, marginal area
+

@@ -1,0 +1,34 @@
+﻿270 波动
+========================================
+Irregular rising and falling, especially of prices, numbers, or emotions; used of markets, statistics, water surfaces, and moods.
+Origin: English: 波 is a wave, and 动 is movement. The image is water rising and falling in waves, which yields the sense of values or feelings moving up and down without a steady course.
+Added: 2026-12-01
+Audio: 270 波动
+------------------------------------------------------------------
+
+1. 最近汇率波动这么大，你担心吗？
+   Meaning: The exchange rate has been fluctuating so much lately; are you worried?
+   Note: Spoken question; 这么大 intensifies the observed swings in the rate.
+
+2. 他的情绪很少波动，总是很平静。
+   Meaning: His mood rarely fluctuates; he is always calm.
+   Note: Negated frequency with 很少; used of moods rather than markets.
+
+3. 股市的波动让很多投资者感到不安。
+   Meaning: Stock market fluctuations make many investors uneasy.
+   Note: Mid-sentence subject causing an effect; common in finance.
+
+4. 受天气影响，今年蔬菜价格的波动比往年更频繁。
+   Meaning: Because of the weather, vegetable prices have fluctuated more often than in previous years.
+   Note: Longer causal sentence; 比往年 compares this year with earlier ones.
+
+5. 水面轻轻波动，映着岸边的灯光。
+   Meaning: The water surface rippled gently, reflecting the lights along the bank.
+   Note: Literal watery sense, common in descriptive writing about scenery.
+
+Collocations:
+  价格波动 - price fluctuation
+  市场波动 - market volatility
+  情绪波动 - mood swings
+  剧烈波动 - violent fluctuation
+

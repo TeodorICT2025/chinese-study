@@ -1,0 +1,34 @@
+﻿55 概念
+========================================
+A generalised understanding of the features shared by a class of things, regarded as a basic unit of thought.
+Origin: The first character originally named a tool for levelling grain in a measure, the second means an idea. The image is of levelling scattered things into one flat measure, so as to form a generalised understanding.
+Added: 2026-12-01
+Audio: 55 概念
+------------------------------------------------------------------
+
+1. 我对这个概念的理解还不够准确。
+   Meaning: My understanding of this concept is not yet accurate enough.
+   Note: Phrases such as grasp a concept, form a concept and clarify a concept are common.
+
+2. 这两个概念你能分得清吗？
+   Meaning: Can you tell these two concepts apart?
+   Note: 分得清 is a potential complement meaning to be able to distinguish.
+
+3. 这个说法并不是法律概念。
+   Meaning: That expression is not a legal concept.
+   Note: 并不是 adds emphasis to the negation; 概念 names an abstract notion.
+
+4. 新概念的提出往往伴随争论。
+   Meaning: Proposing a new concept is usually accompanied by argument.
+   Note: 概念的提出 is a formal nominal phrase common in academic writing.
+
+5. 把概念讲清楚比背定义更难。
+   Meaning: Explaining a concept clearly is harder than memorizing definitions.
+   Note: 把概念讲清楚 uses the 把 construction to move the object forward.
+
+Collocations:
+  基本概念 - the most fundamental idea in a subject
+  抽象概念 - a generalised idea that cannot be directly perceived
+  理解概念 - to grasp what a particular idea means
+  概念清晰 - the idea is defined clearly
+

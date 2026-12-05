@@ -1,0 +1,33 @@
+﻿292 截屏
+========================================
+to screenshot; a screenshot — the everyday verb for capturing a screen (截屏 / 截图 are near-synonyms)
+为什么: 截 is 'to cut off' and 屏 is 'screen': cut a piece out of the screen. 截图 (cut a picture) is the other common form; 截屏 stresses the screen itself.
+日期: 2026-12-01
+音频: 292 截屏
+------------------------------------------------------------------
+
+1. 我把这段对话截屏保存了。
+   释义: I took a screenshot of this conversation and saved it.
+   说明: 截屏保存 = screenshot and save.
+
+2. 截屏之后发给我。
+   释义: Take a screenshot and send it to me.
+   说明: As a bare verb at the start of a clause.
+
+3. 这个软件可以自动截屏。
+   释义: This app can take screenshots automatically.
+   说明: 可以 + 截屏 = can screenshot.
+
+4. 他截屏了整篇文章。
+   释义: He screenshotted the whole article.
+   说明: Increasingly used transitively.
+
+5. 老师让我们截屏提交作业。
+   释义: The teacher told us to submit homework as screenshots.
+   说明: Modern classroom usage.
+
+常用搭配:
+  截屏保存 - to screenshot and save
+  自动截屏 - automatic screenshots
+  截屏发给 - to screenshot and send to
+
