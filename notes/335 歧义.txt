@@ -1,0 +1,33 @@
+﻿335 歧义
+========================================
+ambiguity — a wording that can be read two ways, so meaning forks; a defect in writing or speech, not a poetic quality
+为什么: 歧 is 'a forked road' and 义 is 'meaning': a meaning that forks. The image is a sentence standing at a junction where two readings are both possible.
+日期: 2026-12-01
+音频: 335 歧义
+------------------------------------------------------------------
+
+1. 这句话有歧义，容易误解。
+   释义: This sentence is ambiguous and easily misread.
+   说明: 有歧义 = to be ambiguous; the standard pattern.
+
+2. 为了避免歧义，请写清楚。
+   释义: To avoid ambiguity, please write it clearly.
+   说明: 避免歧义 = avoid ambiguity.
+
+3. 合同里不能出现歧义。
+   释义: A contract must contain no ambiguity.
+   说明: Legal writing: ambiguity is a defect.
+
+4. 这个词在不同语境下有歧义。
+   释义: This word is ambiguous in different contexts.
+   说明: 语境 = context.
+
+5. 他的回答产生了歧义。
+   释义: His answer created ambiguity.
+   说明: 产生歧义 = to produce ambiguity.
+
+常用搭配:
+  有歧义 - to be ambiguous
+  避免歧义 - to avoid ambiguity
+  产生歧义 - to create ambiguity
+
