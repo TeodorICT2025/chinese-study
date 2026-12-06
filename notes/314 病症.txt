@@ -1,0 +1,33 @@
+﻿314 病症
+========================================
+the named condition or complaint — the illness as identified, between the general 疾病 and the specific 症状
+为什么: 病 is 'illness' and 症 is 'the symptom-pattern that identifies it': the named picture of an illness. 疾病 is the category, 病症 the particular complaint, 症状 one manifestation.
+日期: 2026-12-01
+音频: 314 病症
+------------------------------------------------------------------
+
+1. 这些病症看起来很像感冒。
+   释义: These symptoms look a lot like a cold.
+   说明: Used of the observable pattern.
+
+2. 医生根据病症判断病因。
+   释义: The doctor judged the cause from the symptoms.
+   说明: 病症 vs 病因: pattern vs cause.
+
+3. 他只说了自己的病症，没提别的。
+   释义: He described only his complaint and nothing else.
+   说明: Everyday clinical conversation.
+
+4. 这种病症在老年人中比较常见。
+   释义: This condition is fairly common among older people.
+   说明: 病症 as a named condition.
+
+5. 不同的病症需要不同的治疗。
+   释义: Different conditions need different treatments.
+   说明: Plural, categorical use.
+
+常用搭配:
+  常见病症 - a common condition
+  病症表现 - how the condition shows itself
+  判断病症 - to identify the condition
+
