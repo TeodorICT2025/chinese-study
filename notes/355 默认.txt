@@ -1,0 +1,33 @@
+﻿355 默认
+========================================
+default (in computing); to tacitly assume — accepting something as true or agreed without anyone saying so
+为什么: 默 is 'silent' and 认 is 'to acknowledge': acknowledge silently. A default setting is what applies when you say nothing; 默认 as a human verb is assuming something without asking.
+日期: 2026-12-01
+音频: 355 默认
+------------------------------------------------------------------
+
+1. 默认设置是自动保存。
+   释义: The default setting is auto-save.
+   说明: Technical sense: 默认设置 = default settings.
+
+2. 他默认我会同意，其实没有。
+   释义: He assumed I'd agree — I didn't.
+   说明: Human sense: silent assumption, often wrong.
+
+3. 系统默认用中文显示。
+   释义: The system defaults to Chinese.
+   说明: 默认 + verb = defaults to doing.
+
+4. 不要默认别人的想法和你一样。
+   释义: Don't assume others think the way you do.
+   说明: Advice against assuming; 默认 + clause.
+
+5. 你可以改掉默认密码。
+   释义: You can change the default password.
+   说明: Security context; 默认密码.
+
+常用搭配:
+  默认设置 - default settings
+  默认密码 - default password
+  默认…是… - to assume something is...
+
