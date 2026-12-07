@@ -1,0 +1,36 @@
+﻿360 参照系
+========================================
+物理学中为描述运动而选定的坐标系统；引申为看问题、作比较时所依据的立场和标准。
+为什么: 参照 是“对照着看”——参照物摆在那里，你才知道自己动没动；系 是“系统”。所以参照系就是一整套用来定位的坐标：没有它，连“动”和“静”都说不清。引申到生活里，就是“你站在哪儿看这件事”。
+辨析: 参照系 说的是“站在哪个位置看”，标准 说的是“用哪把尺子量”。物理学教材多写“参考系”，人文社科和日常比喻多用“参照系”；具体的那个物体叫“参照物”。
+日期: 2026-12-01
+音频: 360 参照系
+------------------------------------------------------------------
+
+1. 描述运动之前，必须先选定一个参照系。
+   释义: Before describing motion, you have to choose a frame of reference.
+   说明: 这是物理学里的标准说法：动与静不是绝对的，只有相对于某个参照系才有意义。
+
+2. 同一个动作，换一个参照系看，结论就完全不同。
+   释义: Look at the same action from a different frame of reference and the conclusion changes completely.
+   说明: “换一个参照系”是常见的比喻用法，意思是换一个立场或角度重新判断。
+
+3. 这项研究以西方城市为参照系，忽略了本地的差异。
+   释义: The study used Western cities as its frame of reference and overlooked local differences.
+   说明: “以……为参照系”是固定框架，学术写作里很常见；后面常接“忽略了”“遮蔽了”这类批评。
+
+4. 参照系不同，比较的结果也就没有意义。
+   释义: If the frames of reference differ, the comparison is meaningless.
+   说明: 这里 参照系 作主语，前后两个小句构成因果，是论文里常见的句式。
+
+5. 他总把自己放进别人的参照系里衡量，越比越焦虑。
+   释义: He keeps measuring himself against other people's frame of reference, and the more he compares, the more anxious he gets.
+   说明: “放进……里衡量”把抽象的参照系说成一个可以站进去的空间；“越……越……”表示随比较而加剧。
+
+常用搭配:
+  以…为参照系 - 把某事物当作比较的基准
+  换一个参照系 - 换一个立场或角度重新看
+  参照物 - 用来判断运动或变化的具体物体
+  参考系 - 物理学中的同义说法
+  坐标系 - 用数值定位的数学系统
+
