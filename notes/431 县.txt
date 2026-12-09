@@ -1,0 +1,33 @@
+﻿431 县
+========================================
+county — an administrative unit below a city, above a township; also used for the county town
+为什么: The character originally depicted something hanging (a head suspended), later borrowed for the administrative district. In modern China a 县 is rural and usually poorer than a 市.
+日期: 2026-12-01
+音频: 431 县
+------------------------------------------------------------------
+
+1. 这个县有三家医院。
+   释义: This county has three hospitals.
+   说明: Counting facilities within a county.
+
+2. 他出生在一个小县。
+   释义: He was born in a small county.
+   说明: 一个县 = a county.
+
+3. 县里的学校条件比较差。
+   释义: Schools in the county are in poorer condition.
+   说明: 县里的 = in the county; rural gap.
+
+4. 县政府发布了通知。
+   释义: The county government issued a notice.
+   说明: 县政府 = county government; administrative register.
+
+5. 从市里到县里要两个小时。
+   释义: It takes two hours from the city to the county.
+   说明: 市里 vs 县里: city vs county.
+
+常用搭配:
+  县政府 - county government
+  县城 - county town
+  贫困县 - impoverished county
+
