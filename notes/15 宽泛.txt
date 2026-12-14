@@ -1,52 +1,52 @@
 ﻿15 宽泛
 ========================================
 broad and loose - of a definition, category, or scope that covers too much to be precise
-Compare: 宽泛 criticises a scope or definition for being too loose to grasp (定义宽泛, 含义宽泛). 广泛 praises wide extent (广泛应用, 影响广泛). Same 'broad' feeling, opposite evaluation: 宽泛 is vague, 广泛 is far-reaching.
-Added: 2026-12-14
-Audio: audio\15 宽泛.mp3
+辨析: 宽泛 criticises a scope or definition for being too loose to grasp (定义宽泛, 含义宽泛). 广泛 praises wide extent (广泛应用, 影响广泛). Same 'broad' feeling, opposite evaluation: 宽泛 is vague, 广泛 is far-reaching.
+日期: 2026-12-01
+音频: 15 宽泛
 ------------------------------------------------------------------
 
 1. 这个定义太宽泛了，不好操作。
-   English: This definition is too broad to be workable.
-   Note   : 不好操作 = hard to put into practice; the standard complaint about a loose definition.
+   释义: This definition is too broad to be workable.
+   说明: 不好操作 = hard to put into practice; the standard complaint about a loose definition.
 
 2. 文化这个词的含义很宽泛。
-   English: The word culture has a very broad meaning.
-   Note   : 含义 = meaning, connotation; a neutral, descriptive use.
+   释义: The word culture has a very broad meaning.
+   说明: 含义 = meaning, connotation; a neutral, descriptive use.
 
 3. 范围定得太宽泛，反而没人负责。
-   English: The scope was set so broadly that in the end no one was responsible.
-   Note   : 范围 = scope; 反而 = perversely, contrary to intention.
+   释义: The scope was set so broadly that in the end no one was responsible.
+   说明: 范围 = scope; 反而 = perversely, contrary to intention.
 
 4. 他的说法很宽泛，缺少具体标准。
-   English: His statement is vague and lacks concrete criteria.
-   Note   : 说法 = way of putting it, statement; 缺少 = to lack.
+   释义: His statement is vague and lacks concrete criteria.
+   说明: 说法 = way of putting it, statement; 缺少 = to lack.
 
 5. 概念宽泛不等于内容空洞。
-   English: A broad concept doesn't mean the content is empty.
-   Note   : 不等于 = does not equal; 空洞 = hollow.
+   释义: A broad concept doesn't mean the content is empty.
+   说明: 不等于 = does not equal; 空洞 = hollow.
 
 6. 这份标准写得宽泛，执行起来容易有争议。
-   English: This standard is loosely written, so disputes easily arise in enforcement.
-   Note   : 写得 + adjective = written in a certain way; 有争议 = to be disputed.
+   释义: This standard is loosely written, so disputes easily arise in enforcement.
+   说明: 写得 + adjective = written in a certain way; 有争议 = to be disputed.
 
 7. 我们先把宽泛的想法变成具体的计划。
-   English: First let's turn the broad idea into a concrete plan.
-   Note   : 宽泛 contrasted with 具体 - the usual corrective pairing.
+   释义: First let's turn the broad idea into a concrete plan.
+   说明: 宽泛 contrasted with 具体 - the usual corrective pairing.
 
 8. 招聘要求写得太宽泛，投简历的人反而更多。
-   English: The job requirements were written so loosely that even more people applied.
-   Note   : 投简历 = to submit a resume; 反而 more = unexpectedly more.
+   释义: The job requirements were written so loosely that even more people applied.
+   说明: 投简历 = to submit a resume; 反而 more = unexpectedly more.
 
 9. 与广泛相比，宽泛常带一点批评意味。
-   English: Compared with 广泛, 宽泛 often carries a hint of criticism.
-   Note   : 与…相比 = compared with; 带…意味 = to carry a flavour of.
+   释义: Compared with 广泛, 宽泛 often carries a hint of criticism.
+   说明: 与…相比 = compared with; 带…意味 = to carry a flavour of.
 
 10. 讨论范围太宽泛，会议很难得出结论。
-   English: The discussion scope was too broad for the meeting to reach a conclusion.
-   Note   : 得出结论 = to reach a conclusion.
+   释义: The discussion scope was too broad for the meeting to reach a conclusion.
+   说明: 得出结论 = to reach a conclusion.
 
-Collocations:
+常用搭配:
   含义宽泛 - a broad, loose meaning
   定义宽泛 - a loose definition
   范围宽泛 - a broad scope

@@ -1,51 +1,51 @@
 ﻿10 顽固
 ========================================
 stubborn, obstinate; also of illnesses, habits, or problems that are deeply entrenched
-Added: 2026-12-14
-Audio: audio\10 顽固.mp3
+日期: 2026-12-01
+音频: 10 顽固
 ------------------------------------------------------------------
 
 1. 他这人很顽固，谁劝都不听。
-   English: He's very stubborn - no one's advice gets through.
-   Note   : 谁劝都不听 = won't listen to anyone's persuasion; 谁…都… is an emphatic 'anyone'.
+   释义: He's very stubborn - no one's advice gets through.
+   说明: 谁劝都不听 = won't listen to anyone's persuasion; 谁…都… is an emphatic 'anyone'.
 
 2. 这种病很顽固，容易反复。
-   English: This illness is stubborn and tends to come back.
-   Note   : The medical sense: an illness that resists treatment. 反复 = to recur.
+   释义: This illness is stubborn and tends to come back.
+   说明: The medical sense: an illness that resists treatment. 反复 = to recur.
 
 3. 顽固的习惯很难改。
-   English: Deeply ingrained habits are hard to change.
-   Note   : 顽固 can modify things, not just people: 顽固的习惯.
+   释义: Deeply ingrained habits are hard to change.
+   说明: 顽固 can modify things, not just people: 顽固的习惯.
 
 4. 别那么顽固，换个方法试试。
-   English: Don't be so obstinate - try another approach.
-   Note   : 别那么 + adjective = don't be so...
+   释义: Don't be so obstinate - try another approach.
+   说明: 别那么 + adjective = don't be so...
 
 5. 顽固的偏见比无知更难对付。
-   English: Stubborn prejudice is harder to deal with than ignorance.
-   Note   : 偏见 = prejudice; 对付 = to deal with.
+   释义: Stubborn prejudice is harder to deal with than ignorance.
+   说明: 偏见 = prejudice; 对付 = to deal with.
 
 6. 他顽固地坚持自己的看法。
-   English: He stubbornly held on to his own view.
-   Note   : 顽固地 + verb, adverbial; 坚持看法 = to hold a view.
+   释义: He stubbornly held on to his own view.
+   说明: 顽固地 + verb, adverbial; 坚持看法 = to hold a view.
 
 7. 这个问题很顽固，一直没有彻底解决。
-   English: This problem is persistent and has never been fully solved.
-   Note   : 顽固 applied to an abstract problem; 彻底 = thoroughly.
+   释义: This problem is persistent and has never been fully solved.
+   说明: 顽固 applied to an abstract problem; 彻底 = thoroughly.
 
 8. 老人有时候顽固得像个孩子。
-   English: Old people can be as stubborn as children.
-   Note   : adjective + 得 + 像… = to be so X as to resemble...
+   释义: Old people can be as stubborn as children.
+   说明: adjective + 得 + 像… = to be so X as to resemble...
 
 9. 顽固的感冒拖了半个月。
-   English: A stubborn cold dragged on for half a month.
-   Note   : 拖 = to drag on; 半个月 = half a month.
+   释义: A stubborn cold dragged on for half a month.
+   说明: 拖 = to drag on; 半个月 = half a month.
 
 10. 他不是有主见，只是顽固。
-   English: He isn't principled - just stubborn.
-   Note   : 有主见 = to have one's own judgment (positive); 只是 = merely.
+   释义: He isn't principled - just stubborn.
+   说明: 有主见 = to have one's own judgment (positive); 只是 = merely.
 
-Collocations:
+常用搭配:
   很顽固 - to be very stubborn
   顽固的习惯 - a deeply ingrained habit
   顽固地坚持 - to stubbornly insist

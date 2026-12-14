@@ -1,33 +1,52 @@
 ﻿9 泄气
 ========================================
-失去信心、精神不振，也指物体漏气瘪下去
-为什么: 「泄」是漏出，「气」是空气；气漏掉了，人就瘪了劲，引申为失去信心。
+to lose heart or be demoralized; also literally, for something to deflate
 日期: 2026-12-01
 音频: 9 泄气
 ------------------------------------------------------------------
 
 1. 才失败一次就泄气，太早了。
-   释义: 才失败一次就放弃，太早了
-   说明: 「才 + 动词 + 就」表示刚一……就；「太早了」是过早。
+   释义: Giving up after one failure is too soon.
+   说明: 才 + verb + 就 = as soon as; 太早了 = too early, i.e. premature.
 
 2. 轮胎好像泄气了。
-   释义: 轮胎好像漏气瘪了
-   说明: 这是字面义，指空气漏出；「轮胎」就是车胎。
+   释义: The tire seems to have gone flat.
+   说明: The literal sense: air escaping. 轮胎 = tire.
 
 3. 听到这个消息，大家都很泄气。
-   释义: 听到消息，大家都很沮丧
-   说明: 「很 + 泄气」作谓语形容词，表示程度较深。
+   释义: Hearing the news, everyone was demoralized.
+   说明: 很 + 泄气 as a predicate adjective.
 
-4. 连续的失败让队员们泄气。
-   释义: 接连失败让队员们没了劲
-   说明: 「连续」是一个接一个，「队员」是队里的成员。
+4. 别泄气，还有机会。
+   释义: Don't lose heart - there's still a chance.
+   说明: The standard short encouragement, parallel to 别灰心.
 
-5. 项目被砍掉以后，团队难免有些泄气，气氛沉了好几天。
-   释义: After the project was cut, the team inevitably felt deflated and the mood stayed low for days.
-   说明: A longer sentence with 难免有些泄气 describing a natural reaction.
+5. 他一句话就让整个团队开始泄气。
+   释义: One sentence from him was enough to demoralize the whole team.
+   说明: 让 + person + verb = to make someone do something.
+
+6. 气球慢慢泄气了。
+   释义: The balloon slowly deflated.
+   说明: The literal sense again; 慢慢 = slowly.
+
+7. 越是这种时候越不能泄气。
+   释义: Especially at a time like this, you must not lose heart.
+   说明: 越…越… with 不能 to state a rule.
+
+8. 连续的失败让队员们泄气。
+   释义: Repeated failures demoralized the team members.
+   说明: 连续 = successive; 队员 = team member.
+
+9. 泄气的话少说，多想想办法。
+   释义: Say less discouraging talk and think of more solutions.
+   说明: 泄气的话 = demoralizing words; 少说 = say less of it.
+
+10. 他没有泄气，第二天又去面试了。
+   释义: He didn't lose heart and went to another interview the next day.
+   说明: 没有 + verb = did not do; a plain narrative negative.
 
 常用搭配:
-  别泄气 - 别失去信心
-  很泄气 - 很沮丧、很没劲
-  泄气的话 - 打击人信心的话
+  别泄气 - don't lose heart
+  很泄气 - to feel demoralized
+  泄气的话 - discouraging words
 

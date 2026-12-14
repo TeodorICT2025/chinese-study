@@ -1,33 +1,33 @@
 ﻿499 浓
 ========================================
 液体、气味、颜色等很重、很稠，与“淡”相对；也用于比喻，表示程度深。
-Origin: 左边是“氵”，表示与水有关；右边是“农”，只表读音。本义指露水多、液体稠，所以凡是“水分多、味道重、颜色深”的东西，都用“浓”——浓茶、浓雾、浓烟、浓妆，再引申到“浓厚的兴趣”。
-Compare: 浓 多形容液体、气味、颜色，与“淡”相对；厚 指厚度大；密 指间隔小、数量多，与“稀”相对；深 强调程度，抽象事物用得多。
-Added: 2026-12-14
-Audio: audio\499 浓.mp3
+为什么: 左边是“氵”，表示与水有关；右边是“农”，只表读音。本义指露水多、液体稠，所以凡是“水分多、味道重、颜色深”的东西，都用“浓”——浓茶、浓雾、浓烟、浓妆，再引申到“浓厚的兴趣”。
+辨析: 浓 多形容液体、气味、颜色，与“淡”相对；厚 指厚度大；密 指间隔小、数量多，与“稀”相对；深 强调程度，抽象事物用得多。
+日期: 2026-12-01
+音频: 499 浓
 ------------------------------------------------------------------
 
 1. 早上的雾很浓，开车要慢一点。
-   English: The fog was thick this morning, so drive slowly.
-   Note   : 浓 常形容雾、烟、液体；反义词是“淡”。“慢一点”是委婉的提醒。
+   释义: The fog was thick this morning, so drive slowly.
+   说明: 浓 常形容雾、烟、液体；反义词是“淡”。“慢一点”是委婉的提醒。
 
 2. 他喜欢喝浓茶，越苦越好。
-   English: He likes his tea strong — the bitterer the better.
-   Note   : 浓茶 就是泡得很酽的茶；“越……越……”表示程度不断加深。
+   释义: He likes his tea strong — the bitterer the better.
+   说明: 浓茶 就是泡得很酽的茶；“越……越……”表示程度不断加深。
 
 3. 房间里飘着一股浓浓的咖啡香。
-   English: A rich smell of coffee drifted through the room.
-   Note   : 叠用“浓浓的”加强描写，适合气味、雾气、感情；“一股”用来量气味。
+   释义: A rich smell of coffee drifted through the room.
+   说明: 叠用“浓浓的”加强描写，适合气味、雾气、感情；“一股”用来量气味。
 
 4. 我对中国历史产生了浓厚的兴趣。
-   English: I developed a deep interest in Chinese history.
-   Note   : “浓厚的兴趣”是固定搭配，浓 从味觉扩展到了抽象的兴趣。
+   释义: I developed a deep interest in Chinese history.
+   说明: “浓厚的兴趣”是固定搭配，浓 从味觉扩展到了抽象的兴趣。
 
 5. 她化着浓妆，和平时判若两人。
-   English: She was heavily made up, and she looked like a completely different person.
-   Note   : 浓妆 指妆化得重，常与“淡妆”相对；“判若两人”是固定说法。
+   释义: She was heavily made up, and she looked like a completely different person.
+   说明: 浓妆 指妆化得重，常与“淡妆”相对；“判若两人”是固定说法。
 
-Collocations:
+常用搭配:
   浓茶 - 泡得很酽的茶
   浓雾 - 能见度很低的雾
   浓烟 - 又黑又厚的烟

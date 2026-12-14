@@ -1,33 +1,33 @@
 ﻿495 佛系
 ========================================
 形容一种看淡得失、不争不抢、顺其自然的生活态度。
-Origin: 2017 年前后流行的网络词，源自日语“佛系男子”。把“佛”的淡然、不争套在生活态度上：有也行，没有也行，不争不抢，一切随缘。
-Compare: 佛系 是看淡、不争，偏中性；摆烂 是明知不好却放弃努力，更负面；躺平 是拒绝内卷、低欲望地生活；淡然 更书面，也更正面。
-Added: 2026-12-14
-Audio: audio\495 佛系.mp3
+为什么: 2017 年前后流行的网络词，源自日语“佛系男子”。把“佛”的淡然、不争套在生活态度上：有也行，没有也行，不争不抢，一切随缘。
+辨析: 佛系 是看淡、不争，偏中性；摆烂 是明知不好却放弃努力，更负面；躺平 是拒绝内卷、低欲望地生活；淡然 更书面，也更正面。
+日期: 2026-12-01
+音频: 495 佛系
 ------------------------------------------------------------------
 
 1. 他这个人很佛系，升不升职都无所谓。
-   English: He's very Buddhist about things — promoted or not, it doesn't bother him.
-   Note   : 佛系 作形容词，前面可加“很”；“升不升职”是正反并列的问法，表示无论哪种情况。
+   释义: He's very Buddhist about things — promoted or not, it doesn't bother him.
+   说明: 佛系 作形容词，前面可加“很”；“升不升职”是正反并列的问法，表示无论哪种情况。
 
 2. 现在的年轻人越来越佛系，不愿意为小事计较。
-   English: Young people today are increasingly laid-back and unwilling to quibble over small things.
-   Note   : “越来越 + 形容词”表示程度不断加深；计较 指斤斤计较。
+   释义: Young people today are increasingly laid-back and unwilling to quibble over small things.
+   说明: “越来越 + 形容词”表示程度不断加深；计较 指斤斤计较。
 
 3. 面对竞争，他选择佛系一点，不想把自己逼得太紧。
-   English: Facing competition, he chooses to be a bit more laid-back and not push himself too hard.
-   Note   : “选择佛系一点”是口语化说法；太紧 指压力太大。
+   释义: Facing competition, he chooses to be a bit more laid-back and not push himself too hard.
+   说明: “选择佛系一点”是口语化说法；太紧 指压力太大。
 
 4. 说是佛系，其实很多人只是怕失望。
-   English: They call it being laid-back, but for many people it's really just fear of disappointment.
-   Note   : “说是……其实……”用来揭穿表象和真实心态之间的差别。
+   释义: They call it being laid-back, but for many people it's really just fear of disappointment.
+   说明: “说是……其实……”用来揭穿表象和真实心态之间的差别。
 
 5. 工作上可以佛系，但该负责的事还是要做好。
-   English: You can be laid-back at work, but you still have to do the things you're responsible for well.
-   Note   : “可以……但……”先让步再转折，提醒 佛系 不等于不负责。
+   释义: You can be laid-back at work, but you still have to do the things you're responsible for well.
+   说明: “可以……但……”先让步再转折，提醒 佛系 不等于不负责。
 
-Collocations:
+常用搭配:
   佛系青年 - 持佛系态度的年轻人
   佛系心态 - 看淡得失的心态
   佛系生活 - 不争不抢的生活方式

@@ -1,33 +1,33 @@
 ﻿496 修饰
 ========================================
 对事物加以整理、点缀，使其更美观；也指语法中限定、描写中心语。
-Origin: 修 是修整、加工，饰 是装饰、打扮。合起来就是对事物加以修整和点缀，使它更好看——所以房间、容貌、文章都能“修饰”，语法里限定名词、动词的成分也叫“修饰成分”。
-Compare: 修饰 多指加工、点缀，偏书面；装饰 多指用物品装点环境，偏具体；修改 是改动内容或改正错误，不强调美观；润色 专指修改文章，使文字更流畅。
-Added: 2026-12-14
-Audio: audio\496 修饰.mp3
+为什么: 修 是修整、加工，饰 是装饰、打扮。合起来就是对事物加以修整和点缀，使它更好看——所以房间、容貌、文章都能“修饰”，语法里限定名词、动词的成分也叫“修饰成分”。
+辨析: 修饰 多指加工、点缀，偏书面；装饰 多指用物品装点环境，偏具体；修改 是改动内容或改正错误，不强调美观；润色 专指修改文章，使文字更流畅。
+日期: 2026-12-01
+音频: 496 修饰
 ------------------------------------------------------------------
 
 1. 这篇文章稍加修饰就可以发表了。
-   English: This article just needs a light polish before it can be published.
-   Note   : “稍加修饰”表示稍微改一改，常用于文章、照片；稍加 是书面说法。
+   释义: This article just needs a light polish before it can be published.
+   说明: “稍加修饰”表示稍微改一改，常用于文章、照片；稍加 是书面说法。
 
 2. 语法课上，老师让我们找出句子里的修饰成分。
-   English: In grammar class the teacher asked us to pick out the modifiers in the sentence.
-   Note   : “修饰成分”是语法术语，指定语、状语这类成分。
+   释义: In grammar class the teacher asked us to pick out the modifiers in the sentence.
+   说明: “修饰成分”是语法术语，指定语、状语这类成分。
 
 3. 姑娘们用鲜花修饰房屋的门面。
-   English: The girls decorated the front of the house with fresh flowers.
-   Note   : “用……修饰……”表示用某物装点；门面 指房屋临街的一面。
+   释义: The girls decorated the front of the house with fresh flowers.
+   说明: “用……修饰……”表示用某物装点；门面 指房屋临街的一面。
 
 4. 他说话喜欢用华丽的词句修饰，反而显得不真诚。
-   English: He likes to dress up his speech in ornate phrases, which only makes him seem insincere.
-   Note   : “反而”表示结果和预期相反；“华丽的词句”常带一点贬义。
+   释义: He likes to dress up his speech in ornate phrases, which only makes him seem insincere.
+   说明: “反而”表示结果和预期相反；“华丽的词句”常带一点贬义。
 
 5. 她用一条丝巾修饰了一下素色的连衣裙。
-   English: She set off her plain dress with a silk scarf.
-   Note   : 衣物、妆容也是 修饰 的常见对象；“一下”表示轻微的、顺便的动作。
+   释义: She set off her plain dress with a silk scarf.
+   说明: 衣物、妆容也是 修饰 的常见对象；“一下”表示轻微的、顺便的动作。
 
-Collocations:
+常用搭配:
   稍加修饰 - 稍微改动、点缀一下
   修饰成分 - 语法中的定语、状语等
   修饰语 - 起修饰作用的词语

@@ -1,51 +1,51 @@
 ﻿13 诈骗
 ========================================
 fraud, to defraud - obtaining money or property by deception; also the legal charge
-Added: 2026-12-14
-Audio: audio\13 诈骗.mp3
+日期: 2026-12-01
+音频: 13 诈骗
 ------------------------------------------------------------------
 
 1. 他因诈骗罪被判了五年。
-   English: He was sentenced to five years for fraud.
-   Note   : 诈骗罪 = the crime of fraud; 被判 = was sentenced.
+   释义: He was sentenced to five years for fraud.
+   说明: 诈骗罪 = the crime of fraud; 被判 = was sentenced.
 
 2. 接到陌生电话要小心，可能是诈骗。
-   English: Be careful with calls from unknown numbers - it could be a scam.
-   Note   : 陌生 = unfamiliar; 可能是 = might be.
+   释义: Be careful with calls from unknown numbers - it could be a scam.
+   说明: 陌生 = unfamiliar; 可能是 = might be.
 
 3. 网络诈骗的手段越来越多。
-   English: The methods used in online fraud keep multiplying.
-   Note   : 手段 = methods, tactics (often with a negative tint).
+   释义: The methods used in online fraud keep multiplying.
+   说明: 手段 = methods, tactics (often with a negative tint).
 
 4. 老人是电信诈骗的主要目标。
-   English: The elderly are the main target of telecom fraud.
-   Note   : 电信诈骗 = telecom fraud; 目标 = target.
+   释义: The elderly are the main target of telecom fraud.
+   说明: 电信诈骗 = telecom fraud; 目标 = target.
 
 5. 这家公司涉嫌诈骗客户的钱。
-   English: This company is suspected of defrauding customers of their money.
-   Note   : 涉嫌 = to be suspected of; a formal newsregister word.
+   释义: This company is suspected of defrauding customers of their money.
+   说明: 涉嫌 = to be suspected of; a formal newsregister word.
 
 6. 他差点被一个假网站诈骗。
-   English: He was nearly scammed by a fake website.
-   Note   : 差点 = almost; 被…诈骗 = to be defrauded by.
+   释义: He was nearly scammed by a fake website.
+   说明: 差点 = almost; 被…诈骗 = to be defrauded by.
 
 7. 警方提醒市民警惕各类诈骗。
-   English: Police remind citizens to be alert to all kinds of fraud.
-   Note   : 警方 = police (formal); 各类 = various kinds.
+   释义: Police remind citizens to be alert to all kinds of fraud.
+   说明: 警方 = police (formal); 各类 = various kinds.
 
 8. 诈骗分子常常冒充公检法人员。
-   English: Scammers often impersonate police and prosecutors.
-   Note   : 诈骗分子 = fraudsters; 冒充 = to impersonate; 公检法 = police, procuratorate, courts.
+   释义: Scammers often impersonate police and prosecutors.
+   说明: 诈骗分子 = fraudsters; 冒充 = to impersonate; 公检法 = police, procuratorate, courts.
 
 9. 遇到诈骗要立刻报警。
-   English: If you encounter fraud, report it to the police at once.
-   Note   : 一旦…要… and 立刻 both express urgency; 报警 = to report to the police.
+   释义: If you encounter fraud, report it to the police at once.
+   说明: 一旦…要… and 立刻 both express urgency; 报警 = to report to the police.
 
 10. 任何要求转账的客服都可能是诈骗。
-   English: Any customer service asking you to transfer money may be a scam.
-   Note   : 转账 = to transfer money; 客服 = customer service.
+   释义: Any customer service asking you to transfer money may be a scam.
+   说明: 转账 = to transfer money; 客服 = customer service.
 
-Collocations:
+常用搭配:
   网络诈骗 - online fraud
   电信诈骗 - telecom fraud
   诈骗罪 - the crime of fraud

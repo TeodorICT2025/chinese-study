@@ -1,34 +1,53 @@
 ﻿3 抵触情绪
 ========================================
-对某事心生抗拒、反感、不情愿的态度
-为什么: 「抵」是顶住，「触」是碰到，「情绪」是心情；一碰到就想顶回去，就是抵触情绪。
+resistance, antipathy, resentment - an attitude of pushing back against something
 日期: 2026-12-01
 音频: 3 抵触情绪
 ------------------------------------------------------------------
 
 1. 新规定一出来，员工抵触情绪很大。
-   释义: 新规定一出，员工就很反感
-   说明: 「抵触情绪很大」是常见说法，用「大」形容这种情绪。
+   释义: As soon as the new rules came out, staff were strongly resistant.
+   说明: 抵触情绪很大 is the standard predicate: the feeling is 'big'.
 
-2. 孩子对补习班的抵触情绪越来越重。
-   释义: 孩子越来越抗拒上补习班
-   说明: 「越来越重」表示不断加深，「重」常用来形容情绪。
+2. 他对这个安排有很明显的抵触情绪。
+   释义: He clearly resents this arrangement.
+   说明: 对 + thing + 有抵触情绪 = to feel resistance toward something.
 
-3. 奇怪的是，他对这次调动并没有半点抵触情绪。
-   释义: Strangely, he showed not the slightest resistance to this transfer.
-   说明: 并没有半点 is a strong negation, denying even a trace of 抵触情绪.
+3. 带着抵触情绪工作，效率不会高。
+   释义: Working with resentment, you won't be efficient.
+   说明: 带着 + feeling + verb = doing something while holding that feeling.
 
-4. 只要把原因讲清楚，家长们的抵触情绪往往会慢慢消解。
-   释义: As long as the reasons are explained clearly, parents' resistance usually fades.
-   说明: A longer sentence linking clear communication with the easing of 抵触情绪.
+4. 老师的批评引起了学生的抵触情绪。
+   释义: The teacher's criticism provoked resistance among the students.
+   说明: 引起抵触情绪 = to trigger resentment.
 
-5. 抵触情绪一旦蔓延开来，再好的方案也推不动。
-   释义: Once resistance spreads, even the best plan cannot be pushed through.
-   说明: 一旦…也 pattern shows how 抵触情绪 can block any proposal.
+5. 先消除抵触情绪，再谈具体方案。
+   释义: First ease the resistance, then talk about the concrete plan.
+   说明: 消除 = to dispel; the sentence uses the 先…再… sequence.
+
+6. 孩子对补习班的抵触情绪越来越重。
+   释义: The child's resistance to the tutoring class keeps growing.
+   说明: 越来越重 = heavier and heavier; 重 suits emotions and burdens.
+
+7. 这种抵触情绪背后，其实是害怕改变。
+   释义: Behind this resistance is really a fear of change.
+   说明: 背后 = behind (it); 其实是 = is actually.
+
+8. 他没有直接反对，但看得出有抵触情绪。
+   释义: He didn't object outright, but you could tell he resented it.
+   说明: 看得出 = one can tell; 直接反对 = to oppose outright.
+
+9. 沟通不到位，就容易产生抵触情绪。
+   释义: When communication is poor, resentment easily arises.
+   说明: 不到位 = not up to standard; 产生 = to generate.
+
+10. 抵触情绪一旦形成，很难靠一两次会议化解。
+   释义: Once resistance forms, it's hard to dissolve with one or two meetings.
+   说明: 一旦…就/很难… = once X happens, Y follows; 化解 = to dissolve or resolve.
 
 常用搭配:
-  抵触情绪很大 - 非常抗拒、反感
-  有抵触情绪 - 心里不情愿、有反感
-  引起抵触情绪 - 引发别人的反感和抗拒
-  消除抵触情绪 - 化解别人的反感和抗拒
+  抵触情绪很大 - to be strongly resistant
+  有抵触情绪 - to feel resentful about something
+  引起抵触情绪 - to provoke resistance
+  消除抵触情绪 - to dispel resentment
 

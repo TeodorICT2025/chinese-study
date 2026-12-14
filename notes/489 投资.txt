@@ -1,33 +1,33 @@
 ﻿489 投资
 ========================================
 为将来获得回报而投入钱财或资源；也比喻把精力、时间投在某件事上。
-Origin: 投 是“投进去”，资 是“钱财”。投资 就是“把钱投进去，等以后连本带利收回来”。所以它既能说真正的钱，也能比喻精力、时间和感情——凡是为了以后有回报而先付出的，都可以说成投资。
-Compare: 投资 强调为了回报而投放，对象多指钱财和长期项目；投入 更中性，常指精力、时间、感情，不强调回报；花 最口语，只表示支出。
-Added: 2026-12-14
-Audio: audio\489 投资.mp3
+为什么: 投 是“投进去”，资 是“钱财”。投资 就是“把钱投进去，等以后连本带利收回来”。所以它既能说真正的钱，也能比喻精力、时间和感情——凡是为了以后有回报而先付出的，都可以说成投资。
+辨析: 投资 强调为了回报而投放，对象多指钱财和长期项目；投入 更中性，常指精力、时间、感情，不强调回报；花 最口语，只表示支出。
+日期: 2026-12-01
+音频: 489 投资
 ------------------------------------------------------------------
 
 1. 很多父母愿意把钱投资在孩子的教育上。
-   English: Many parents are willing to invest money in their children's education.
-   Note   : “把钱投资在……上”是固定框架：在 引出领域，上 收尾，不能换成“在……里”。
+   释义: Many parents are willing to invest money in their children's education.
+   说明: “把钱投资在……上”是固定框架：在 引出领域，上 收尾，不能换成“在……里”。
 
 2. 他辞了工作，把全部精力投资在自己的创业项目上。
-   English: He quit his job and poured all his energy into his own startup.
-   Note   : 精力 是比喻用法：精力不是钱，但同样可以“投进去”，期待以后有回报。
+   释义: He quit his job and poured all his energy into his own startup.
+   说明: 精力 是比喻用法：精力不是钱，但同样可以“投进去”，期待以后有回报。
 
 3. 与其买名牌包，不如把钱投资在健康上。
-   English: Rather than buying designer bags, it's better to invest the money in your health.
-   Note   : “与其……不如……”用来比较两种选择，后半句用 投资 点出哪种更划算。
+   释义: Rather than buying designer bags, it's better to invest the money in your health.
+   说明: “与其……不如……”用来比较两种选择，后半句用 投资 点出哪种更划算。
 
 4. 这家公司把大部分资金投资在技术研发上。
-   English: The company invests most of its capital in technology R&D.
-   Note   : 这是 投资 的本义，对象是钱；“资金”“研发”都是商业写作里的常见词。
+   释义: The company invests most of its capital in technology R&D.
+   说明: 这是 投资 的本义，对象是钱；“资金”“研发”都是商业写作里的常见词。
 
 5. 把时间投资在学习上，短期看是吃亏，长期看最划算。
-   English: Investing your time in learning looks like a loss in the short run, but it pays off best in the long run.
-   Note   : “短期看……长期看……”把投资的逻辑讲透了；“把时间投资在……上”是励志文章里的常见说法。
+   释义: Investing your time in learning looks like a loss in the short run, but it pays off best in the long run.
+   说明: “短期看……长期看……”把投资的逻辑讲透了；“把时间投资在……上”是励志文章里的常见说法。
 
-Collocations:
+常用搭配:
   投资教育 - 把钱和资源投在教育上
   投资未来 - 为将来的发展投入
   投资者 - 出资的一方
