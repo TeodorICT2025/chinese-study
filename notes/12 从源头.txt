@@ -1,34 +1,53 @@
 ﻿12 从源头
 ========================================
-从事物开始的地方入手，比喻从根本上解决问题
-为什么: 「从」是从，「源」是水开始流的地方，「头」是头；从水的发源处着手，就是从根本处下手。
-日期: 2026-12-01
-音频: 12 从源头
+from the source - a phrase used for tackling a problem at its origin rather than patching symptoms
+Added: 2026-12-14
+Audio: audio\12 从源头.mp3
 ------------------------------------------------------------------
 
-1. 只有从源头减少排放，空气才会变好。
-   释义: 只有从源头减排，空气才会好
-   说明: 「只有……才……」表示必须具备前面的条件。
+1. 治理污染要从源头抓起。
+   English: Pollution control has to start at the source.
+   Note   : 从源头抓起 = to grasp it from the source; 抓 is the standard verb in this official register.
 
-2. 光靠罚款治标不治本，还得从源头管起。
-   释义: 罚款只能治标，还得从源头管
-   说明: 「治标不治本」指只解决表面，不管根本原因。
+2. 解决问题要从源头入手。
+   English: To solve the problem, start from its root.
+   Note   : 从…入手 = to begin with; pairs naturally with 从源头.
 
-3. 不从源头治理，问题怎么可能断根？
-   释义: If you don't deal with the root cause, how can the problem ever be wiped out?
-   说明: Question with a negative clause; stresses fixing the cause, not the symptom.
+3. 食品安全要从源头把关。
+   English: Food safety must be controlled at the source.
+   Note   : 把关 = to act as gatekeeper, to check at the critical point.
 
-4. 光换包装不从源头减量，垃圾还是那么多。
-   释义: Changing packaging alone without cutting waste at the source still leaves just as much rubbish.
-   说明: Negative contrast: treating the surface while ignoring the root problem.
+4. 只有从源头减少排放，空气才会变好。
+   English: Only by cutting emissions at the source will the air improve.
+   Note   : 只有…才… = only if X, then Y.
 
-5. 治理网络谣言，得从源头查起。
-   释义: To deal with online rumours, the investigation has to start at the source.
-   说明: Short and punchy; the phrase introduces where an investigation begins.
+5. 从源头上杜绝浪费，比事后补救更有效。
+   English: Preventing waste at the source is more effective than remedying it afterwards.
+   Note   : 杜绝 = to eradicate; 事后补救 = to fix things after the fact.
 
-常用搭配:
-  从源头抓起 - 从根本上着手
-  从源头入手 - 从根上开始
-  从源头解决 - 从根本上解决
-  从源头上杜绝 - 从根源上彻底防止
+6. 这次改革就是要从源头解决审批太多的问题。
+   English: This reform is meant to fix, at the root, the problem of too many approvals.
+   Note   : 审批 = administrative approval; 就是 = is precisely.
+
+7. 要从源头查清这笔钱的去向。
+   English: We need to trace where this money went, starting from the source.
+   Note   : 查清 = to investigate thoroughly; 去向 = where something went.
+
+8. 光靠罚款治标不治本，还得从源头管起。
+   English: Fines only treat symptoms, not the cause - you have to regulate from the source.
+   Note   : 治标不治本 = treating symptoms, not the root - the idiom this phrase answers.
+
+9. 从源头切断假货的供应链，才能真正打击造假。
+   English: Only by cutting the counterfeit supply chain at its source can you truly fight faking.
+   Note   : 切断 = to cut off; 造假 = to counterfeit.
+
+10. 与其反复修补，不如从源头把设计做对。
+   English: Rather than patch it repeatedly, get the design right at the source.
+   Note   : 与其…不如… = rather than A, better to B.
+
+Collocations:
+  从源头抓起 - to tackle it at the source
+  从源头入手 - to begin at the root
+  从源头解决 - to solve at the source
+  从源头上杜绝 - to eradicate at the source
 

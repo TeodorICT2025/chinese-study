@@ -1,35 +1,54 @@
 ﻿14 广泛
 ========================================
-范围大、涉及面广，多指影响、使用、讨论与兴趣
-为什么: 「广」是宽广，「泛」是漫开、浮起；像水一样铺得很开，就是范围广大。
-辨析: 「广泛」说范围广、涉及的人与地方多，如广泛应用、广泛讨论；「宽泛」说定义或范围太松、不够精确，如含义宽泛。广泛多为褒义，宽泛多含批评。
-日期: 2026-12-01
-音频: 14 广泛
+broad, extensive, wide-ranging - of influence, use, discussion, interests, or contact
+Compare: 广泛 describes wide extent - many people, places, or areas are covered (广泛应用, 广泛讨论). 宽泛 describes a definition or scope that is too loose (含义宽泛), often with mild criticism. 广泛 is usually praise; 宽泛 is usually a complaint.
+Added: 2026-12-14
+Audio: audio\14 广泛.mp3
 ------------------------------------------------------------------
 
-1. 他的研究兴趣非常广泛。
-   释义: 他的研究兴趣非常广
-   说明: 「兴趣广泛」是固定搭配，带称赞的意思。
+1. 这个话题引起了广泛的讨论。
+   English: This topic sparked wide discussion.
+   Note   : 广泛的 + noun: 广泛 as an attributive before 讨论.
 
-2. 新产品得到了广泛的好评。
-   释义: 新产品得到普遍好评
-   说明: 「得到 + 好评」表示获得好的评价。
+2. 他的研究兴趣非常广泛。
+   English: His research interests are very broad.
+   Note   : 兴趣广泛 is a fixed and complimentary pairing.
 
-3. 广泛阅读对写作很有帮助。
-   释义: 多读书对写作很有帮助
-   说明: 这里「广泛」作状语修饰动词，指阅读面很宽。
+3. 这种方法已经被广泛应用。
+   English: This method has already been widely applied.
+   Note   : 被广泛应用 = widely used; a very common passive pattern.
 
-4. 这一发现引起了国际同行的广泛关注。
-   释义: The discovery drew wide attention from international peers.
-   说明: Mid-sentence modifier; a common formal pairing with drawing attention.
+4. 新产品得到了广泛的好评。
+   English: The new product received widespread praise.
+   Note   : 得到 + 好评 = to receive positive reviews.
 
-5. 她广泛接触不同行业的人，眼界开阔了不少。
-   释义: She came into broad contact with people from many industries and broadened her horizons.
-   说明: Describes a person's reach; shows breadth of experience rather than scope.
+5. 他在社会各界有广泛的人脉。
+   English: He has extensive connections across different sectors.
+   Note   : 人脉 = personal connections; 社会各界 = all sectors of society.
 
-常用搭配:
-  广泛应用 - 被普遍使用
-  广泛讨论 - 大家普遍讨论
-  兴趣广泛 - 爱好很多、面很广
-  广泛征求 - 大范围地征求意见
+6. 广泛阅读对写作很有帮助。
+   English: Reading widely is very helpful for writing.
+   Note   : Here 广泛 is adverbial before a verb: 广泛阅读 = read widely.
+
+7. 这个问题的影响十分广泛。
+   English: The impact of this problem is very broad.
+   Note   : 十分 = very; 影响 = influence or impact.
+
+8. 政府广泛征求了市民的意见。
+   English: The government solicited citizens' opinions extensively.
+   Note   : 征求 + 意见 = to seek opinions; 广泛 modifies the verb.
+
+9. 这项技术在农村地区推广得很广泛。
+   English: This technology has spread very widely in rural areas.
+   Note   : 推广得 + complement: the spread reaches a wide extent.
+
+10. 广泛合作比单打独斗更容易成功。
+   English: Broad cooperation succeeds more easily than going it alone.
+   Note   : 单打独斗 = to fight alone, a vivid idiom.
+
+Collocations:
+  广泛应用 - widely used
+  广泛讨论 - wide discussion
+  兴趣广泛 - to have broad interests
+  广泛征求 - to solicit widely
 
