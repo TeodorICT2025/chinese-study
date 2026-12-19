@@ -1,0 +1,33 @@
+﻿573 路径
+========================================
+a path, a route — literal or the way to a goal; also a file path in computing
+为什么: 路 is 'a road' and 径 is 'a narrow path': roads and paths. 路径 is the route to a destination, literal or figurative.
+日期: 2026-12-01
+音频: 573 路径
+------------------------------------------------------------------
+
+1. 这条路径通往山顶。
+   释义: This path leads to the summit.
+   说明: The literal path.
+
+2. 成长没有捷径，但有路径。
+   释义: Growth has no shortcut, but it has a path.
+   说明: The figurative route; 捷径 = shortcut.
+
+3. 他找到了解决问题的路径。
+   释义: He found a route to solving the problem.
+   说明: 解决问题的路径 = a way to solve.
+
+4. 学习路径要因人而异。
+   释义: A learning path should differ by person.
+   说明: 学习路径 = a learning route.
+
+5. 文件保存路径在哪里？
+   释义: Where is the file's save path?
+   说明: The computing sense: a file path.
+
+常用搭配:
+  学习路径 - a learning path
+  解决问题路径 - a way to solve a problem
+  保存路径 - a save path (computing)
+
