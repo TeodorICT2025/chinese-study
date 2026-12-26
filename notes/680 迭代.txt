@@ -1,0 +1,36 @@
+﻿680 迭代
+========================================
+反复执行、一轮一轮改进的过程；现代常指产品、算法、版本不断更新升级。
+Origin: 迭 是轮流、交替、一个接一个，代 是更替、替代。合起来就是“一个接一个地替换”。在数学和计算机里，它指反复用上一次的结果算出下一次；到了商业语境，就是产品不断推出新版本、边用边改。
+Compare: 迭代 指反复更新、一轮一轮改进，多用于产品、算法、版本；更新 指换成新的版本或内容；升级 指等级、配置提高；循环 指周而复始地重复，不一定变好；重复 是照原样再来一遍。
+Added: 2026-12-24
+Audio: audio\680 迭代.mp3
+------------------------------------------------------------------
+
+1. 这款软件每个月迭代一次，功能越来越完善。
+   English: This software gets an update every month, and its features keep getting better.
+   Note   : 迭代 作动词，后面可带“一次”；“越来越”表示持续改进。
+
+2. 快速迭代是互联网产品的常见做法。
+   English: Rapid iteration is standard practice for internet products.
+   Note   : “快速迭代”是固定搭配，指小步快跑、不断改进。
+
+3. 我们的方案还要经过几轮迭代才能定稿。
+   English: Our plan will need several more rounds of iteration before it's finalized.
+   Note   : “几轮迭代”是常见量词搭配；“定稿”指定下最终版本。
+
+4. 这个算法通过不断迭代，结果越来越精确。
+   English: Through constant iteration, the algorithm's results become increasingly accurate.
+   Note   : “通过不断迭代”表示靠反复试算来改进；“精确”指准确、误差小。
+
+5. 与其等一个完美版本，不如先上线再迭代。
+   English: Rather than waiting for a perfect version, it's better to launch first and then iterate.
+   Note   : “与其……不如……”比较两种策略；“先……再……”表示先后顺序。
+
+Collocations:
+  快速迭代 - 小步快跑、不断改进
+  产品迭代 - 产品一版一版地更新
+  版本迭代 - 软件版本不断更新
+  几轮迭代 - 经过好几轮改进
+  不断迭代 - 持续反复地改进
+
