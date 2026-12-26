@@ -181,6 +181,8 @@
   #subs .szh { font-family:"Microsoft YaHei","PingFang SC",serif; font-size:19px;
     line-height:1.35; margin:1px 0; }
   #subs .sen { font-size:12.5px; color:#cdc4bd; }
+  ol li.cur { background:#f6ead6; border-radius:6px; }
+  ol li.cur .zh, ol li.cur .gzh { color:var(--accent); font-weight:700; }
   @media print { #subs { display:none; } body.subs-on { padding-top:0; } }
 
 </style>
@@ -12685,6 +12687,28 @@
     itEl.textContent = kindOf(track) + track.label;
   }
 
+  function highlightInline(a, t) {
+    const root = a.closest('article.card, .gitem');
+    if (!root || !t || !t.lines || !t.lines.length) return;
+    const det = root.querySelector('details');
+    if (det && !det.open) det.open = true;
+    const ol = root.querySelector('ol');
+    if (!ol) return;
+    let idx = 0;
+    for (let k = 0; k < t.lines.length; k++) {
+      if (typeof t.lines[k].start === 'number' && a.currentTime + 0.02 >= t.lines[k].start) idx = k;
+    }
+    const lis = ol.children;
+    for (let k = 0; k < lis.length; k++) {
+      const on = (k === idx);
+      if (lis[k].classList.contains('cur') !== on) lis[k].classList.toggle('cur', on);
+    }
+    const cur = lis[idx];
+    if (cur && cur.scrollIntoView) {
+      try { cur.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+    }
+  }
+
   function play() {
     userPaused = false;
     audio.play().then(function () {
@@ -12845,14 +12869,30 @@
     a.addEventListener('play', function () {
       const i = parseInt(a.getAttribute('data-track'), 10);
       if (isNaN(i) || i < 0 || i >= TRACKS.length) return;
-      try { a.pause(); a.currentTime = 0; } catch (e) {}
-      if (shuffling) {
-        shuffling = false;
-        shufBtn.classList.remove('on');
-        rebuildOrder();
+      // play this card's audio in place and keep the loop bar in sync (no re-routing, no double audio)
+      current = TRACKS[i];
+      const op = order.indexOf(i);
+      if (op >= 0) pos = op;
+      setNow(current);
+      highlight(current.id);
+      document.body.classList.add('subs-on');
+      setSub(current, 0);
+      if ('mediaSession' in navigator) {
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: current.label,
+            artist: '中文学习 · ' + (current.kind === 'vocab' ? '词汇' : '语法'),
+            album: 'Chinese Study Loop'
+          });
+        } catch (e) {}
       }
-      focusTrack(i);
-      play();
+    });
+    a.addEventListener('timeupdate', function () {
+      const i = parseInt(a.getAttribute('data-track'), 10);
+      const t = TRACKS[i];
+      if (!t) return;
+      setSub(t, a.currentTime);
+      highlightInline(a, t);
     });
   });
 
