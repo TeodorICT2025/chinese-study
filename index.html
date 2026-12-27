@@ -12978,16 +12978,17 @@
     itEl.textContent = kindOf(track) + track.label;
   }
 
-  function highlightInline(a, t) {
-    const root = a.closest('article.card, .gitem');
-    if (!root || !t || !t.lines || !t.lines.length) return;
+  function highlightInline(t, time) {
+    if (!t || !t.lines || !t.lines.length) return;
+    const root = t.id ? document.getElementById(t.id) : null;
+    if (!root) return;
     const det = root.querySelector('details');
     if (det && !det.open) det.open = true;
     const ol = root.querySelector('ol');
     if (!ol) return;
     let idx = 0;
     for (let k = 0; k < t.lines.length; k++) {
-      if (typeof t.lines[k].start === 'number' && a.currentTime + 0.02 >= t.lines[k].start) idx = k;
+      if (typeof t.lines[k].start === 'number' && time + 0.02 >= t.lines[k].start) idx = k;
     }
     const lis = ol.children;
     for (let k = 0; k < lis.length; k++) {
@@ -13160,30 +13161,14 @@
     a.addEventListener('play', function () {
       const i = parseInt(a.getAttribute('data-track'), 10);
       if (isNaN(i) || i < 0 || i >= TRACKS.length) return;
-      // play this card's audio in place and keep the loop bar in sync (no re-routing, no double audio)
-      current = TRACKS[i];
-      const op = order.indexOf(i);
-      if (op >= 0) pos = op;
-      setNow(current);
-      highlight(current.id);
-      document.body.classList.add('subs-on');
-      setSub(current, 0);
-      if ('mediaSession' in navigator) {
-        try {
-          navigator.mediaSession.metadata = new MediaMetadata({
-            title: current.label,
-            artist: '中文学习 · ' + (current.kind === 'vocab' ? '词汇' : '语法'),
-            album: 'Chinese Study Loop'
-          });
-        } catch (e) {}
+      try { a.pause(); a.currentTime = 0; } catch (e) {}
+      if (shuffling) {
+        shuffling = false;
+        shufBtn.classList.remove('on');
+        rebuildOrder();
       }
-    });
-    a.addEventListener('timeupdate', function () {
-      const i = parseInt(a.getAttribute('data-track'), 10);
-      const t = TRACKS[i];
-      if (!t) return;
-      setSub(t, a.currentTime);
-      highlightInline(a, t);
+      focusTrack(i);
+      play();
     });
   });
 
@@ -13196,6 +13181,7 @@
   // keep the lock-screen scrubber honest
   audio.addEventListener('timeupdate', function () {
     setSub(current, audio.currentTime);
+    highlightInline(current, audio.currentTime);
     if (!('mediaSession' in navigator) || !navigator.mediaSession.setPositionState) return;
     if (!isFinite(audio.duration) || audio.duration <= 0) return;
     try {
