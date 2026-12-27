@@ -1,33 +1,33 @@
 ﻿684 营造
 ========================================
 建造；也指有意识地制造、形成某种气氛、环境或关系。
-Origin: 营 是营建、经营，造 是建造。本义是修建房屋、工程；后来引申为“用心造出某种氛围或关系”，所以 营造 的宾语常常是看不见的气氛、环境。
-Compare: 营造 多与气氛、环境、氛围搭配，强调有意识地创造；建造 指实际建造房屋、桥梁；创造 指从无到有造出新事物；制造 可用于具体产品，也可指造成不好的局面（如制造麻烦）。
-Added: 2026-12-26
-Audio: audio\684 营造.mp3
+为什么: 营 是营建、经营，造 是建造。本义是修建房屋、工程；后来引申为“用心造出某种氛围或关系”，所以 营造 的宾语常常是看不见的气氛、环境。
+辨析: 营造 多与气氛、环境、氛围搭配，强调有意识地创造；建造 指实际建造房屋、桥梁；创造 指从无到有造出新事物；制造 可用于具体产品，也可指造成不好的局面（如制造麻烦）。
+日期: 2026-12-01
+音频: 684 营造
 ------------------------------------------------------------------
 
 1. 婚礼现场布置得很温馨，营造出浪漫的气氛。
-   English: The wedding venue was warmly decorated, creating a romantic atmosphere.
-   Note   : “营造出……的气氛”是固定搭配；“温馨”常用来形容现场。
+   释义: The wedding venue was warmly decorated, creating a romantic atmosphere.
+   说明: “营造出……的气氛”是固定搭配；“温馨”常用来形容现场。
 
 2. 学校努力为学生营造良好的学习环境。
-   English: The school works hard to create a good learning environment for its students.
-   Note   : “为……营造……环境”是常见句式；“良好”偏书面。
+   释义: The school works hard to create a good learning environment for its students.
+   说明: “为……营造……环境”是常见句式；“良好”偏书面。
 
 3. 媒体故意营造紧张的氛围，吸引读者点击。
-   English: The media deliberately creates a tense atmosphere to attract clicks.
-   Note   : “故意营造”带贬义，指刻意制造某种印象；“点击”指点击阅读。
+   释义: The media deliberately creates a tense atmosphere to attract clicks.
+   说明: “故意营造”带贬义，指刻意制造某种印象；“点击”指点击阅读。
 
 4. 良好的沟通有助于营造和谐的团队关系。
-   English: Good communication helps build harmonious relations within a team.
-   Note   : “营造和谐的关系”偏书面；“有助于”是书面表达。
+   释义: Good communication helps build harmonious relations within a team.
+   说明: “营造和谐的关系”偏书面；“有助于”是书面表达。
 
 5. 城市里的公园，为居民营造了一个放松身心的空间。
-   English: The city's parks create a space for residents to relax body and mind.
-   Note   : “营造……空间”是近年常见的公共空间说法；“放松身心”是固定搭配。
+   释义: The city's parks create a space for residents to relax body and mind.
+   说明: “营造……空间”是近年常见的公共空间说法；“放松身心”是固定搭配。
 
-Collocations:
+常用搭配:
   营造气氛 - 有意识地形成某种气氛
   营造氛围 - 营造某种整体感觉
   营造环境 - 创造某种环境

@@ -1,33 +1,33 @@
 ﻿681 表率
 ========================================
 供别人学习、效仿的榜样；也指带头示范的人。
-Origin: 表 是标记，古代立木测日影的标杆也叫“表”，引申为示范、标准；率 是带领、率先。合起来就是“立在前面作标记、带着大家走的人”，也就是榜样。
-Compare: 表率 指人，强调带头作用，多用于领导、长辈；榜样 最常用，可指人也可指精神；模范 多指在某方面表现突出、被评为先进的人；典型 中性，指有代表性的人或事。
-Added: 2026-12-26
-Audio: audio\681 表率.mp3
+为什么: 表 是标记，古代立木测日影的标杆也叫“表”，引申为示范、标准；率 是带领、率先。合起来就是“立在前面作标记、带着大家走的人”，也就是榜样。
+辨析: 表率 指人，强调带头作用，多用于领导、长辈；榜样 最常用，可指人也可指精神；模范 多指在某方面表现突出、被评为先进的人；典型 中性，指有代表性的人或事。
+日期: 2026-12-01
+音频: 681 表率
 ------------------------------------------------------------------
 
 1. 他处处以身作则，给大家做出了表率。
-   English: He leads by personal example and sets a model for everyone.
-   Note   : “做出表率”是常见搭配，指用行动带头；“以身作则”是固定说法。
+   释义: He leads by personal example and sets a model for everyone.
+   说明: “做出表率”是常见搭配，指用行动带头；“以身作则”是固定说法。
 
 2. 作为班长，他应该在劳动中起表率作用。
-   English: As class monitor, he should set an example in the work.
-   Note   : “起表率作用”是固定说法，多用于工作、集体场合。
+   释义: As class monitor, he should set an example in the work.
+   说明: “起表率作用”是固定说法，多用于工作、集体场合。
 
 3. 领导干部要带头遵纪守法，做群众的表率。
-   English: Leading officials should take the lead in obeying discipline and the law, and set an example for the public.
-   Note   : “做……的表率”多用于正式讲话；“带头”与表率呼应。
+   释义: Leading officials should take the lead in obeying discipline and the law, and set an example for the public.
+   说明: “做……的表率”多用于正式讲话；“带头”与表率呼应。
 
 4. 父母的一言一行就是孩子的表率。
-   English: A parent's every word and deed is a model for the child.
-   Note   : “一言一行”指每一句话、每一个举动；“就是”加强判断。
+   释义: A parent's every word and deed is a model for the child.
+   说明: “一言一行”指每一句话、每一个举动；“就是”加强判断。
 
 5. 他不只是嘴上说说，而是用行动为同事树立了表率。
-   English: He doesn't just talk — he sets an example for his colleagues through action.
-   Note   : “树立表率”较书面；“不只是……而是……”强调实际行动。
+   释义: He doesn't just talk — he sets an example for his colleagues through action.
+   说明: “树立表率”较书面；“不只是……而是……”强调实际行动。
 
-Collocations:
+常用搭配:
   做出表率 - 用行动带头示范
   起表率作用 - 起到带头示范的作用
   为人表率 - 做别人的榜样

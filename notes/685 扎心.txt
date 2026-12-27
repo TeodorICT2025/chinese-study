@@ -1,33 +1,33 @@
 ﻿685 扎心
 ========================================
 形容话语或事情刺痛人心，让人心里难受。
-Origin: 扎 是用尖东西刺、插，心 是心。字面就是“扎到心上”。这是网络流行语，形容一句话、一件事正好戳中痛处，让人心里一紧；语气比“伤心”轻，常带调侃。
-Compare: 扎心 口语、网络语，形容被戳中痛处，多用于调侃；刺耳 指话听着不舒服，偏批评；伤人 指伤害别人感情，语气重；心痛 指自己伤心。书面语里可用“刺痛人心”。
-Added: 2026-12-26
-Audio: audio\685 扎心.mp3
+为什么: 扎 是用尖东西刺、插，心 是心。字面就是“扎到心上”。这是网络流行语，形容一句话、一件事正好戳中痛处，让人心里一紧；语气比“伤心”轻，常带调侃。
+辨析: 扎心 口语、网络语，形容被戳中痛处，多用于调侃；刺耳 指话听着不舒服，偏批评；伤人 指伤害别人感情，语气重；心痛 指自己伤心。书面语里可用“刺痛人心”。
+日期: 2026-12-01
+音频: 685 扎心
 ------------------------------------------------------------------
 
 1. 他这句话虽然没错，但听着真扎心。
-   English: What he said isn't wrong, but it really stings to hear.
-   Note   : “真扎心”是口语感叹；“虽然……但……”表示让步。
+   释义: What he said isn't wrong, but it really stings to hear.
+   说明: “真扎心”是口语感叹；“虽然……但……”表示让步。
 
 2. 看到同龄人一个个买房，他觉得挺扎心的。
-   English: Seeing people his age buying homes one after another stings him a bit.
-   Note   : “挺扎心的”是常见口语说法；“一个个”表示一个接一个。
+   释义: Seeing people his age buying homes one after another stings him a bit.
+   说明: “挺扎心的”是常见口语说法；“一个个”表示一个接一个。
 
 3. 最扎心的是，努力了半天成绩还是没上去。
-   English: What hurts most is that after all that effort, the results still didn't improve.
-   Note   : “最扎心的是……”用来引出最难受的一点；“成绩没上去”是口语说法。
+   释义: What hurts most is that after all that effort, the results still didn't improve.
+   说明: “最扎心的是……”用来引出最难受的一点；“成绩没上去”是口语说法。
 
 4. 网友的评论很扎心：成年人的崩溃都是静悄悄的。
-   English: A netizen's comment cut deep: when adults fall apart, they do it quietly.
-   Note   : “很扎心”可形容评论、句子、事实；冒号后是对评论内容的引述。
+   释义: A netizen's comment cut deep: when adults fall apart, they do it quietly.
+   说明: “很扎心”可形容评论、句子、事实；冒号后是对评论内容的引述。
 
 5. 别再说那些扎心的话了，她已经很难过了。
-   English: Stop saying those cutting things — she's already upset enough.
-   Note   : “扎心的话”作定语；“难过”比“扎心”更普通、更直接。
+   释义: Stop saying those cutting things — she's already upset enough.
+   说明: “扎心的话”作定语；“难过”比“扎心”更普通、更直接。
 
-Collocations:
+常用搭配:
   真扎心 - 真让人心里难受（口语）
   扎心的话 - 戳人痛处的话
   最扎心的是 - 最让人难受的一点是

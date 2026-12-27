@@ -1,33 +1,33 @@
 ﻿682 雅量
 ========================================
 宽宏的气度，能容人容事；也指高雅的胸襟。
-Origin: 雅 是高雅、不俗，《诗经》里有“大雅”“小雅”；量 是度量、胸襟。合起来就是“高雅的肚量”，指一个人心胸开阔、不斤斤计较，能把别人的冒犯轻轻放下。
-Compare: 雅量 多指宽容、不计较的气度，带褒义；度量 指能容忍的限度，中性，常说“度量小”；气度 指人的风度胸襟，范围更广；胸怀 指抱负和心胸，更书面。
-Added: 2026-12-26
-Audio: audio\682 雅量.mp3
+为什么: 雅 是高雅、不俗，《诗经》里有“大雅”“小雅”；量 是度量、胸襟。合起来就是“高雅的肚量”，指一个人心胸开阔、不斤斤计较，能把别人的冒犯轻轻放下。
+辨析: 雅量 多指宽容、不计较的气度，带褒义；度量 指能容忍的限度，中性，常说“度量小”；气度 指人的风度胸襟，范围更广；胸怀 指抱负和心胸，更书面。
+日期: 2026-12-01
+音频: 682 雅量
 ------------------------------------------------------------------
 
 1. 他很有雅量，别人当面指出他的错误，他也虚心接受。
-   English: He is generous-minded — he takes it well when someone points out his mistakes to his face.
-   Note   : “很有雅量”是口语里最常见的肯定说法；“虚心接受”是常见搭配。
+   释义: He is generous-minded — he takes it well when someone points out his mistakes to his face.
+   说明: “很有雅量”是口语里最常见的肯定说法；“虚心接受”是常见搭配。
 
 2. 面对批评，能一笑置之，需要一点雅量。
-   English: Laughing off criticism takes a degree of magnanimity.
-   Note   : “需要一点雅量”表示宽容是要有修养的；“一笑置之”是固定说法。
+   释义: Laughing off criticism takes a degree of magnanimity.
+   说明: “需要一点雅量”表示宽容是要有修养的；“一笑置之”是固定说法。
 
 3. 没有雅量的人，听不得半句不同意见。
-   English: Someone without magnanimity can't stand even half a sentence of disagreement.
-   Note   : “没有雅量的人”作主语，后面用“听不得”写出具体表现。
+   释义: Someone without magnanimity can't stand even half a sentence of disagreement.
+   说明: “没有雅量的人”作主语，后面用“听不得”写出具体表现。
 
 4. 此事若有冒犯，还望您雅量包涵。
-   English: If this has caused any offence, I hope you will be generous enough to overlook it.
-   Note   : “雅量包涵”是客套话，用于请求对方原谅，多见于书信。
+   释义: If this has caused any offence, I hope you will be generous enough to overlook it.
+   说明: “雅量包涵”是客套话，用于请求对方原谅，多见于书信。
 
 5. 一个人的雅量，常常在失意时看得最清楚。
-   English: A person's magnanimity is often seen most clearly when things go against them.
-   Note   : “在……时看得最清楚”是议论句式，把抽象品质放进具体情境。
+   释义: A person's magnanimity is often seen most clearly when things go against them.
+   说明: “在……时看得最清楚”是议论句式，把抽象品质放进具体情境。
 
-Collocations:
+常用搭配:
   很有雅量 - 心胸宽广、能容人
   雅量包涵 - 宽宏大量、多多原谅（客套）
   缺乏雅量 - 心胸不够开阔
