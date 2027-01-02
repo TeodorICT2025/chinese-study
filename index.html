@@ -13831,10 +13831,6 @@
       const on = (k === idx);
       if (lis[k].classList.contains('cur') !== on) lis[k].classList.toggle('cur', on);
     }
-    const cur = lis[idx];
-    if (cur && cur.scrollIntoView) {
-      try { cur.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
-    }
   }
 
   function play() {
